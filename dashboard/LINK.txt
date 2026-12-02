@@ -1,7 +1,1 @@
-https://datalens.yandex.ru/ВАША_ПУБЛИЧНАЯ_ССЫЛКА_СЮДА
-
-Инструкция:
-1. Загрузите data/source.csv в Yandex DataLens.
-2. Соберите дашборд по требованиям (см. README.md).
-3. Включите публичный доступ к дашборду и замените первую строку этого файла на полученную ссылку.
-4. Сделайте скриншот дашборда и сохраните его в dashboard/dashboard.png.
+https://datalens.yandex/r74h5e3r0mcoa?_share_link=public
